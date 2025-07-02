@@ -47,13 +47,13 @@ const consoleLive = {
 };
 
 const extractPhotoUrls = async (page: Page): Promise<string[]> => {
-  return await page.evaluate(() => {
+  return await page.evaluate((): string[] => {
     const photoUrlRegex = /https:\/\/lh3\.googleusercontent\.com\/pw\/[^"'\]]+/g;
     const html = document.documentElement.innerHTML;
     const matches = html.match(photoUrlRegex) || [];
 
     // Clean URLs by removing sizing parameters (everything after =w or =h)
-    const cleanUrls = matches.map(url => {
+    const cleanUrls = matches.map((url: string) => {
       const baseUrl = url.split('=')[0];
       return baseUrl;
     });
