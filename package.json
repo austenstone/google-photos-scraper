@@ -1,0 +1,35 @@
+{
+  "name": "google-photos-scraper",
+  "version": "1.0.0",
+  "description": "A tool to scrape image URLs from public Google Photos albums",
+  "main": "dist/photos.js",
+  "bin": {
+    "google-photos-scraper": "dist/photos.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/photos.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "google-photos",
+    "scraper",
+    "images",
+    "cli"
+  ],
+  "author": "Austen Stone",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.10",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "playwright": "^1.53.2"
+  }
+}
